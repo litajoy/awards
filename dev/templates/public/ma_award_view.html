@@ -38,7 +38,7 @@
 									<div class="contentRow-snippet">{{ snippet($userAward.reason, 200) }}</div>
 								</xf:if>
 								<xf:if is="$userAward.expiry_date">
-									<div class="contentRow-minor">{{ phrase('ma_expires:') }} <xf:date time="{$userAward.expiry_date}" /></div>
+									<div class="contentRow-minor">{{ phrase('ma_expires_colon') }} <xf:date time="{$userAward.expiry_date}" /></div>
 								</xf:if>
 							</div>
 						</div>

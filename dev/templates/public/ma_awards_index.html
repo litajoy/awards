@@ -41,6 +41,7 @@
 		<xf:if is="$awards is not empty">
 			<ol class="block-body">
 				<xf:foreach loop="$awards" value="$award">
+<xf:set var="$awardId" value="{$award.award_id}" />
 					<li class="block-row block-row--separated">
 						<div class="contentRow">
 							<div class="contentRow-figure">
@@ -48,7 +49,7 @@
 							</div>
 							<div class="contentRow-main">
 								<div class="contentRow-extra contentRow-extra--large">
-									{{ phrase('ma_x_holders', {'count': number($holderCounts.{$award.award_id})}) }}
+									{{ phrase('ma_x_holders', {'count': number($holderCounts.{$awardId})}) }}
 								</div>
 								<h3 class="contentRow-header"><a href="{{ link('awards', $award) }}">{$award.title}</a></h3>
 								<xf:if is="$award.description">

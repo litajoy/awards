@@ -1,7 +1,7 @@
 <xf:if is="$award.isInsert()">
 	<xf:title>{{ phrase('ma_add_award') }}</xf:title>
 <xf:else />
-	<xf:title>{{ phrase('ma_edit_award:') }} {$award.title}</xf:title>
+	<xf:title>{{ phrase('ma_edit_award_colon') }} {$award.title}</xf:title>
 </xf:if>
 
 <xf:pageaction if="$award.isUpdate()">

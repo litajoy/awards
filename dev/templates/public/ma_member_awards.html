@@ -10,7 +10,7 @@
 		<xf:if is="$userAwards is not empty">
 			<xf:if is="$user.ma_award_points">
 				<div class="block-body block-row block-row--separated u-muted">
-					{{ phrase('ma_total_award_points:') }} <strong>{{ number($user.ma_award_points) }}</strong>
+					{{ phrase('ma_total_award_points_colon') }} <strong>{{ number($user.ma_award_points) }}</strong>
 				</div>
 			</xf:if>
 			<ol class="block-body">
@@ -35,7 +35,7 @@
 											<li>{{ phrase('ma_by_x', {'name': $userAward.given_by_username}) }}</li>
 										</xf:if>
 										<xf:if is="$userAward.expiry_date && !$userAward.is_expired">
-											<li>{{ phrase('ma_expires:') }} <xf:date time="{$userAward.expiry_date}" /></li>
+											<li>{{ phrase('ma_expires_colon') }} <xf:date time="{$userAward.expiry_date}" /></li>
 										</xf:if>
 										<xf:if is="$userAward.Award.points">
 											<li>{{ phrase('ma_x_points', {'points': number($userAward.Award.points)}) }}</li>

@@ -14,10 +14,11 @@
 			<div class="block-body">
 				<xf:datalist>
 					<xf:foreach loop="$awards" value="$award">
+<xf:set var="$awardId" value="{$award.award_id}" />
 						<xf:datarow rowclass="{{ $award.active ? '' : 'dataList-row--disabled' }}">
 							<xf:main href="{{ link('member-awards/edit', $award) }}" label="{$award.title}"
 								hint="{{ $award.award_type == 'expiring' ? phrase('ma_expiring') : phrase('ma_permanent') }}"
-								explain="{{ phrase('ma_x_current_holders', {'count': number($holderCounts.{$award.award_id})}) }}" />
+								explain="{{ phrase('ma_x_current_holders', {'count': number($holderCounts.{$awardId})}) }}" />
 							<xf:cell href="{{ link('member-award-grants', null, {'award_id': $award.award_id}) }}" class="dataList-cell--action dataList-cell--alt">
 								{{ phrase('ma_grants') }}
 							</xf:cell>
