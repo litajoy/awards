@@ -9,7 +9,12 @@ class Award extends AbstractController
 {
 	protected function preDispatchController($action, ParameterBag $params)
 	{
-		$this->assertAdminPermission('memberAwards');
+		// Admins who can manage trophies can also manage awards, without an extra permission to tick.
+		$visitor = \XF::visitor();
+		if (!$visitor->hasAdminPermission('memberAwards') && !$visitor->hasAdminPermission('trophy'))
+		{
+			throw $this->exception($this->noPermission());
+		}
 	}
 
 	public function actionIndex()

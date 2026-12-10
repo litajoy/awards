@@ -1,91 +1,91 @@
 <?xml version="1.0" encoding="utf-8"?>
 <phrases>
-  <phrase title="admin_navigation.memberAwardGrants" version_id="1000370" version_string="1.0.3"><![CDATA[Member award grants]]></phrase>
-  <phrase title="admin_navigation.memberAwards" version_id="1000370" version_string="1.0.3"><![CDATA[Member awards]]></phrase>
-  <phrase title="admin_permission.memberAwards" version_id="1000370" version_string="1.0.3"><![CDATA[Manage member awards]]></phrase>
-  <phrase title="alert_opt_out.ma_user_award_award" version_id="1000370" version_string="1.0.3"><![CDATA[Receives an award]]></phrase>
-  <phrase title="cron_entry.memberAwardsExpire" version_id="1000370" version_string="1.0.3"><![CDATA[Expire member awards]]></phrase>
-  <phrase title="ma_active" version_id="1000370" version_string="1.0.3"><![CDATA[Active]]></phrase>
-  <phrase title="ma_add_award" version_id="1000370" version_string="1.0.3"><![CDATA[Add award]]></phrase>
-  <phrase title="ma_alert_member" version_id="1000370" version_string="1.0.3"><![CDATA[Send the member an alert]]></phrase>
-  <phrase title="ma_all_awards" version_id="1000370" version_string="1.0.3"><![CDATA[All awards]]></phrase>
-  <phrase title="ma_any_status" version_id="1000370" version_string="1.0.3"><![CDATA[Any status]]></phrase>
-  <phrase title="ma_award" version_id="1000370" version_string="1.0.3"><![CDATA[Award]]></phrase>
-  <phrase title="ma_award_description_explain" version_id="1000370" version_string="1.0.3"><![CDATA[Shown on the awards page and the award's own page.]]></phrase>
-  <phrase title="ma_award_granted" version_id="1000370" version_string="1.0.3"><![CDATA[The award has been granted.]]></phrase>
-  <phrase title="ma_award_grants" version_id="1000370" version_string="1.0.3"><![CDATA[Award grants]]></phrase>
-  <phrase title="ma_award_has_no_default_duration" version_id="1000370" version_string="1.0.3"><![CDATA[This award has no default duration. Please choose when it expires.]]></phrase>
-  <phrase title="ma_award_is_active" version_id="1000370" version_string="1.0.3"><![CDATA[Award is active]]></phrase>
-  <phrase title="ma_award_is_active_explain" version_id="1000370" version_string="1.0.3"><![CDATA[Inactive awards cannot be granted and are hidden everywhere, but existing grants are kept.]]></phrase>
-  <phrase title="ma_award_type" version_id="1000370" version_string="1.0.3"><![CDATA[Award type]]></phrase>
-  <phrase title="ma_awarded" version_id="1000370" version_string="1.0.3"><![CDATA[Awarded]]></phrase>
-  <phrase title="ma_awards" version_id="1000370" version_string="1.0.3"><![CDATA[Awards]]></phrase>
-  <phrase title="ma_by_x" version_id="1000370" version_string="1.0.3"><![CDATA[by {name}]]></phrase>
-  <phrase title="ma_current_holders" version_id="1000370" version_string="1.0.3"><![CDATA[Current holders]]></phrase>
-  <phrase title="ma_days" version_id="1000370" version_string="1.0.3"><![CDATA[days]]></phrase>
-  <phrase title="ma_default_duration_explain" version_id="1000370" version_string="1.0.3"><![CDATA[Default number of days a grant lasts. Use 0 to make staff pick a duration or date each time.]]></phrase>
-  <phrase title="ma_edit_award_colon" version_id="1000370" version_string="1.0.3"><![CDATA[Edit award:]]></phrase>
-  <phrase title="ma_expired" version_id="1000370" version_string="1.0.3"><![CDATA[Expired]]></phrase>
-  <phrase title="ma_expires" version_id="1000370" version_string="1.0.3"><![CDATA[Expires]]></phrase>
-  <phrase title="ma_expires_after" version_id="1000370" version_string="1.0.3"><![CDATA[Expires after]]></phrase>
-  <phrase title="ma_expires_after_x_days" version_id="1000370" version_string="1.0.3"><![CDATA[expires after {days} days]]></phrase>
-  <phrase title="ma_expires_colon" version_id="1000370" version_string="1.0.3"><![CDATA[Expires:]]></phrase>
-  <phrase title="ma_expires_on" version_id="1000370" version_string="1.0.3"><![CDATA[Expires at the end of]]></phrase>
-  <phrase title="ma_expiring" version_id="1000370" version_string="1.0.3"><![CDATA[Expiring]]></phrase>
-  <phrase title="ma_expiring_explain" version_id="1000370" version_string="1.0.3"><![CDATA[Stops displaying after a set time. Staff can override the expiry when granting.]]></phrase>
-  <phrase title="ma_expiry" version_id="1000370" version_string="1.0.3"><![CDATA[Expiry]]></phrase>
-  <phrase title="ma_expiry_must_be_in_future" version_id="1000370" version_string="1.0.3"><![CDATA[The expiry date must be in the future.]]></phrase>
-  <phrase title="ma_filter" version_id="1000370" version_string="1.0.3"><![CDATA[Filter]]></phrase>
-  <phrase title="ma_grant_award" version_id="1000370" version_string="1.0.3"><![CDATA[Grant award]]></phrase>
-  <phrase title="ma_grant_award_to_x" version_id="1000370" version_string="1.0.3"><![CDATA[Grant award to {name}]]></phrase>
-  <phrase title="ma_grants" version_id="1000370" version_string="1.0.3"><![CDATA[Grants]]></phrase>
-  <phrase title="ma_icon" version_id="1000370" version_string="1.0.3"><![CDATA[Icon]]></phrase>
-  <phrase title="ma_icon_font_awesome" version_id="1000370" version_string="1.0.3"><![CDATA[Font Awesome icon]]></phrase>
-  <phrase title="ma_icon_font_awesome_explain" version_id="1000370" version_string="1.0.3"><![CDATA[Icon name such as <code>fa-trophy</code>, <code>fa-medal</code> or <code>fa-star</code>. Add a style prefix like <code>fas fa-award</code> if needed.]]></phrase>
-  <phrase title="ma_icon_image" version_id="1000370" version_string="1.0.3"><![CDATA[Image]]></phrase>
-  <phrase title="ma_icon_image_explain" version_id="1000370" version_string="1.0.3"><![CDATA[Image URL or a path relative to your forum root, such as <code>data/assets/awards/helper.png</code>. Square images around 64x64 work best.]]></phrase>
-  <phrase title="ma_member_awards" version_id="1000370" version_string="1.0.3"><![CDATA[Member awards]]></phrase>
-  <phrase title="ma_never" version_id="1000370" version_string="1.0.3"><![CDATA[Never]]></phrase>
-  <phrase title="ma_never_expires" version_id="1000370" version_string="1.0.3"><![CDATA[Never expires]]></phrase>
-  <phrase title="ma_no_awards_have_been_created_yet" version_id="1000370" version_string="1.0.3"><![CDATA[No awards have been created yet.]]></phrase>
-  <phrase title="ma_no_awards_have_been_granted_yet" version_id="1000370" version_string="1.0.3"><![CDATA[No matching award grants were found.]]></phrase>
-  <phrase title="ma_nobody_holds_this_award" version_id="1000370" version_string="1.0.3"><![CDATA[Nobody currently holds this award.]]></phrase>
-  <phrase title="ma_permanent" version_id="1000370" version_string="1.0.3"><![CDATA[Permanent]]></phrase>
-  <phrase title="ma_permanent_explain" version_id="1000370" version_string="1.0.3"><![CDATA[Stays on the member until revoked.]]></phrase>
-  <phrase title="ma_please_enter_expiry_date" version_id="1000370" version_string="1.0.3"><![CDATA[Please choose an expiry date.]]></phrase>
-  <phrase title="ma_please_enter_number_of_days" version_id="1000370" version_string="1.0.3"><![CDATA[Please enter the number of days before the award expires.]]></phrase>
-  <phrase title="ma_please_enter_valid_icon" version_id="1000370" version_string="1.0.3"><![CDATA[Please enter a valid icon.]]></phrase>
-  <phrase title="ma_points" version_id="1000370" version_string="1.0.3"><![CDATA[Points]]></phrase>
-  <phrase title="ma_points_explain" version_id="1000370" version_string="1.0.3"><![CDATA[Optional. Points are totalled on the member's Awards tab while the award is active.]]></phrase>
-  <phrase title="ma_reason_explain" version_id="1000370" version_string="1.0.3"><![CDATA[Shown to the member and on the awards page.]]></phrase>
-  <phrase title="ma_rebuild_caches" version_id="1000370" version_string="1.0.3"><![CDATA[Rebuild award caches]]></phrase>
-  <phrase title="ma_rebuild_caches_explain" version_id="1000370" version_string="1.0.3"><![CDATA[Rebuilds the cached award list and every member's displayed awards. This is normally kept up to date automatically.]]></phrase>
-  <phrase title="ma_rebuild_now" version_id="1000370" version_string="1.0.3"><![CDATA[Rebuild now]]></phrase>
-  <phrase title="ma_rebuilding_member_awards" version_id="1000370" version_string="1.0.3"><![CDATA[Rebuilding member awards]]></phrase>
-  <phrase title="ma_recent_winners" version_id="1000370" version_string="1.0.3"><![CDATA[Recent winners]]></phrase>
-  <phrase title="ma_requested_award_not_found" version_id="1000370" version_string="1.0.3"><![CDATA[The requested award could not be found.]]></phrase>
-  <phrase title="ma_revoke" version_id="1000370" version_string="1.0.3"><![CDATA[Revoke]]></phrase>
-  <phrase title="ma_total_award_points_colon" version_id="1000370" version_string="1.0.3"><![CDATA[Total award points:]]></phrase>
-  <phrase title="ma_unknown_member" version_id="1000370" version_string="1.0.3"><![CDATA[Unknown member]]></phrase>
-  <phrase title="ma_use_award_default" version_id="1000370" version_string="1.0.3"><![CDATA[Use the award's default]]></phrase>
-  <phrase title="ma_use_award_default_explain" version_id="1000370" version_string="1.0.3"><![CDATA[Permanent awards never expire. Expiring awards use their default duration.]]></phrase>
-  <phrase title="ma_user_award" version_id="1000370" version_string="1.0.3"><![CDATA[Member award]]></phrase>
-  <phrase title="ma_user_awards" version_id="1000370" version_string="1.0.3"><![CDATA[Member awards]]></phrase>
-  <phrase title="ma_viewing_member_awards" version_id="1000370" version_string="1.0.3"><![CDATA[Viewing member awards]]></phrase>
-  <phrase title="ma_x_current_holders" version_id="1000370" version_string="1.0.3"><![CDATA[{count} current holder(s)]]></phrase>
-  <phrase title="ma_x_gave_you_the_award_y" version_id="1000370" version_string="1.0.3"><![CDATA[{name} gave you the award {award}.]]></phrase>
-  <phrase title="ma_x_has_no_awards" version_id="1000370" version_string="1.0.3"><![CDATA[{name} has not received any awards yet.]]></phrase>
-  <phrase title="ma_x_holders" version_id="1000370" version_string="1.0.3"><![CDATA[{count} holder(s)]]></phrase>
-  <phrase title="ma_x_points" version_id="1000370" version_string="1.0.3"><![CDATA[{points} points]]></phrase>
-  <phrase title="ma_x_received_y" version_id="1000370" version_string="1.0.3"><![CDATA[{name} received {award}]]></phrase>
-  <phrase title="nav.memberAwards" version_id="1000370" version_string="1.0.3"><![CDATA[Awards]]></phrase>
-  <phrase title="option.maPostbitLimit" version_id="1000370" version_string="1.0.3"><![CDATA[Maximum awards shown in posts]]></phrase>
-  <phrase title="option.maRecentLimit" version_id="1000370" version_string="1.0.3"><![CDATA[Recent winners on the awards page]]></phrase>
-  <phrase title="option_explain.maPostbitLimit" version_id="1000370" version_string="1.0.3"><![CDATA[The number of award icons shown under a member's avatar in posts. Set to 0 to hide awards in posts.]]></phrase>
-  <phrase title="option_explain.maRecentLimit" version_id="1000370" version_string="1.0.3"><![CDATA[How many of the most recent award grants to list on the public awards page.]]></phrase>
-  <phrase title="option_group.memberAwards" version_id="1000370" version_string="1.0.3"><![CDATA[Member awards]]></phrase>
-  <phrase title="option_group_description.memberAwards" version_id="1000370" version_string="1.0.3"><![CDATA[Options for the manually granted member awards system.]]></phrase>
-  <phrase title="permission.memberAwards_grant" version_id="1000370" version_string="1.0.3"><![CDATA[Grant and revoke awards]]></phrase>
-  <phrase title="permission.memberAwards_view" version_id="1000370" version_string="1.0.3"><![CDATA[View awards]]></phrase>
-  <phrase title="permission_interface.memberAwards" version_id="1000370" version_string="1.0.3"><![CDATA[Member awards permissions]]></phrase>
+  <phrase title="admin_navigation.memberAwardGrants" version_id="1000470" version_string="1.0.4"><![CDATA[Member award grants]]></phrase>
+  <phrase title="admin_navigation.memberAwards" version_id="1000470" version_string="1.0.4"><![CDATA[Member awards]]></phrase>
+  <phrase title="admin_permission.memberAwards" version_id="1000470" version_string="1.0.4"><![CDATA[Manage member awards]]></phrase>
+  <phrase title="alert_opt_out.ma_user_award_award" version_id="1000470" version_string="1.0.4"><![CDATA[Receives an award]]></phrase>
+  <phrase title="cron_entry.memberAwardsExpire" version_id="1000470" version_string="1.0.4"><![CDATA[Expire member awards]]></phrase>
+  <phrase title="ma_active" version_id="1000470" version_string="1.0.4"><![CDATA[Active]]></phrase>
+  <phrase title="ma_add_award" version_id="1000470" version_string="1.0.4"><![CDATA[Add award]]></phrase>
+  <phrase title="ma_alert_member" version_id="1000470" version_string="1.0.4"><![CDATA[Send the member an alert]]></phrase>
+  <phrase title="ma_all_awards" version_id="1000470" version_string="1.0.4"><![CDATA[All awards]]></phrase>
+  <phrase title="ma_any_status" version_id="1000470" version_string="1.0.4"><![CDATA[Any status]]></phrase>
+  <phrase title="ma_award" version_id="1000470" version_string="1.0.4"><![CDATA[Award]]></phrase>
+  <phrase title="ma_award_description_explain" version_id="1000470" version_string="1.0.4"><![CDATA[Shown on the awards page and the award's own page.]]></phrase>
+  <phrase title="ma_award_granted" version_id="1000470" version_string="1.0.4"><![CDATA[The award has been granted.]]></phrase>
+  <phrase title="ma_award_grants" version_id="1000470" version_string="1.0.4"><![CDATA[Award grants]]></phrase>
+  <phrase title="ma_award_has_no_default_duration" version_id="1000470" version_string="1.0.4"><![CDATA[This award has no default duration. Please choose when it expires.]]></phrase>
+  <phrase title="ma_award_is_active" version_id="1000470" version_string="1.0.4"><![CDATA[Award is active]]></phrase>
+  <phrase title="ma_award_is_active_explain" version_id="1000470" version_string="1.0.4"><![CDATA[Inactive awards cannot be granted and are hidden everywhere, but existing grants are kept.]]></phrase>
+  <phrase title="ma_award_type" version_id="1000470" version_string="1.0.4"><![CDATA[Award type]]></phrase>
+  <phrase title="ma_awarded" version_id="1000470" version_string="1.0.4"><![CDATA[Awarded]]></phrase>
+  <phrase title="ma_awards" version_id="1000470" version_string="1.0.4"><![CDATA[Awards]]></phrase>
+  <phrase title="ma_by_x" version_id="1000470" version_string="1.0.4"><![CDATA[by {name}]]></phrase>
+  <phrase title="ma_current_holders" version_id="1000470" version_string="1.0.4"><![CDATA[Current holders]]></phrase>
+  <phrase title="ma_days" version_id="1000470" version_string="1.0.4"><![CDATA[days]]></phrase>
+  <phrase title="ma_default_duration_explain" version_id="1000470" version_string="1.0.4"><![CDATA[Default number of days a grant lasts. Use 0 to make staff pick a duration or date each time.]]></phrase>
+  <phrase title="ma_edit_award_colon" version_id="1000470" version_string="1.0.4"><![CDATA[Edit award:]]></phrase>
+  <phrase title="ma_expired" version_id="1000470" version_string="1.0.4"><![CDATA[Expired]]></phrase>
+  <phrase title="ma_expires" version_id="1000470" version_string="1.0.4"><![CDATA[Expires]]></phrase>
+  <phrase title="ma_expires_after" version_id="1000470" version_string="1.0.4"><![CDATA[Expires after]]></phrase>
+  <phrase title="ma_expires_after_x_days" version_id="1000470" version_string="1.0.4"><![CDATA[expires after {days} days]]></phrase>
+  <phrase title="ma_expires_colon" version_id="1000470" version_string="1.0.4"><![CDATA[Expires:]]></phrase>
+  <phrase title="ma_expires_on" version_id="1000470" version_string="1.0.4"><![CDATA[Expires at the end of]]></phrase>
+  <phrase title="ma_expiring" version_id="1000470" version_string="1.0.4"><![CDATA[Expiring]]></phrase>
+  <phrase title="ma_expiring_explain" version_id="1000470" version_string="1.0.4"><![CDATA[Stops displaying after a set time. Staff can override the expiry when granting.]]></phrase>
+  <phrase title="ma_expiry" version_id="1000470" version_string="1.0.4"><![CDATA[Expiry]]></phrase>
+  <phrase title="ma_expiry_must_be_in_future" version_id="1000470" version_string="1.0.4"><![CDATA[The expiry date must be in the future.]]></phrase>
+  <phrase title="ma_filter" version_id="1000470" version_string="1.0.4"><![CDATA[Filter]]></phrase>
+  <phrase title="ma_grant_award" version_id="1000470" version_string="1.0.4"><![CDATA[Grant award]]></phrase>
+  <phrase title="ma_grant_award_to_x" version_id="1000470" version_string="1.0.4"><![CDATA[Grant award to {name}]]></phrase>
+  <phrase title="ma_grants" version_id="1000470" version_string="1.0.4"><![CDATA[Grants]]></phrase>
+  <phrase title="ma_icon" version_id="1000470" version_string="1.0.4"><![CDATA[Icon]]></phrase>
+  <phrase title="ma_icon_font_awesome" version_id="1000470" version_string="1.0.4"><![CDATA[Font Awesome icon]]></phrase>
+  <phrase title="ma_icon_font_awesome_explain" version_id="1000470" version_string="1.0.4"><![CDATA[Icon name such as <code>fa-trophy</code>, <code>fa-medal</code> or <code>fa-star</code>. Add a style prefix like <code>fas fa-award</code> if needed.]]></phrase>
+  <phrase title="ma_icon_image" version_id="1000470" version_string="1.0.4"><![CDATA[Image]]></phrase>
+  <phrase title="ma_icon_image_explain" version_id="1000470" version_string="1.0.4"><![CDATA[Image URL or a path relative to your forum root, such as <code>data/assets/awards/helper.png</code>. Square images around 64x64 work best.]]></phrase>
+  <phrase title="ma_member_awards" version_id="1000470" version_string="1.0.4"><![CDATA[Member awards]]></phrase>
+  <phrase title="ma_never" version_id="1000470" version_string="1.0.4"><![CDATA[Never]]></phrase>
+  <phrase title="ma_never_expires" version_id="1000470" version_string="1.0.4"><![CDATA[Never expires]]></phrase>
+  <phrase title="ma_no_awards_have_been_created_yet" version_id="1000470" version_string="1.0.4"><![CDATA[No awards have been created yet.]]></phrase>
+  <phrase title="ma_no_awards_have_been_granted_yet" version_id="1000470" version_string="1.0.4"><![CDATA[No matching award grants were found.]]></phrase>
+  <phrase title="ma_nobody_holds_this_award" version_id="1000470" version_string="1.0.4"><![CDATA[Nobody currently holds this award.]]></phrase>
+  <phrase title="ma_permanent" version_id="1000470" version_string="1.0.4"><![CDATA[Permanent]]></phrase>
+  <phrase title="ma_permanent_explain" version_id="1000470" version_string="1.0.4"><![CDATA[Stays on the member until revoked.]]></phrase>
+  <phrase title="ma_please_enter_expiry_date" version_id="1000470" version_string="1.0.4"><![CDATA[Please choose an expiry date.]]></phrase>
+  <phrase title="ma_please_enter_number_of_days" version_id="1000470" version_string="1.0.4"><![CDATA[Please enter the number of days before the award expires.]]></phrase>
+  <phrase title="ma_please_enter_valid_icon" version_id="1000470" version_string="1.0.4"><![CDATA[Please enter a valid icon.]]></phrase>
+  <phrase title="ma_points" version_id="1000470" version_string="1.0.4"><![CDATA[Points]]></phrase>
+  <phrase title="ma_points_explain" version_id="1000470" version_string="1.0.4"><![CDATA[Optional. Points are totalled on the member's Awards tab while the award is active.]]></phrase>
+  <phrase title="ma_reason_explain" version_id="1000470" version_string="1.0.4"><![CDATA[Shown to the member and on the awards page.]]></phrase>
+  <phrase title="ma_rebuild_caches" version_id="1000470" version_string="1.0.4"><![CDATA[Rebuild award caches]]></phrase>
+  <phrase title="ma_rebuild_caches_explain" version_id="1000470" version_string="1.0.4"><![CDATA[Rebuilds the cached award list and every member's displayed awards. This is normally kept up to date automatically.]]></phrase>
+  <phrase title="ma_rebuild_now" version_id="1000470" version_string="1.0.4"><![CDATA[Rebuild now]]></phrase>
+  <phrase title="ma_rebuilding_member_awards" version_id="1000470" version_string="1.0.4"><![CDATA[Rebuilding member awards]]></phrase>
+  <phrase title="ma_recent_winners" version_id="1000470" version_string="1.0.4"><![CDATA[Recent winners]]></phrase>
+  <phrase title="ma_requested_award_not_found" version_id="1000470" version_string="1.0.4"><![CDATA[The requested award could not be found.]]></phrase>
+  <phrase title="ma_revoke" version_id="1000470" version_string="1.0.4"><![CDATA[Revoke]]></phrase>
+  <phrase title="ma_total_award_points_colon" version_id="1000470" version_string="1.0.4"><![CDATA[Total award points:]]></phrase>
+  <phrase title="ma_unknown_member" version_id="1000470" version_string="1.0.4"><![CDATA[Unknown member]]></phrase>
+  <phrase title="ma_use_award_default" version_id="1000470" version_string="1.0.4"><![CDATA[Use the award's default]]></phrase>
+  <phrase title="ma_use_award_default_explain" version_id="1000470" version_string="1.0.4"><![CDATA[Permanent awards never expire. Expiring awards use their default duration.]]></phrase>
+  <phrase title="ma_user_award" version_id="1000470" version_string="1.0.4"><![CDATA[Member award]]></phrase>
+  <phrase title="ma_user_awards" version_id="1000470" version_string="1.0.4"><![CDATA[Member awards]]></phrase>
+  <phrase title="ma_viewing_member_awards" version_id="1000470" version_string="1.0.4"><![CDATA[Viewing member awards]]></phrase>
+  <phrase title="ma_x_current_holders" version_id="1000470" version_string="1.0.4"><![CDATA[{count} current holder(s)]]></phrase>
+  <phrase title="ma_x_gave_you_the_award_y" version_id="1000470" version_string="1.0.4"><![CDATA[{name} gave you the award {award}.]]></phrase>
+  <phrase title="ma_x_has_no_awards" version_id="1000470" version_string="1.0.4"><![CDATA[{name} has not received any awards yet.]]></phrase>
+  <phrase title="ma_x_holders" version_id="1000470" version_string="1.0.4"><![CDATA[{count} holder(s)]]></phrase>
+  <phrase title="ma_x_points" version_id="1000470" version_string="1.0.4"><![CDATA[{points} points]]></phrase>
+  <phrase title="ma_x_received_y" version_id="1000470" version_string="1.0.4"><![CDATA[{name} received {award}]]></phrase>
+  <phrase title="nav.memberAwards" version_id="1000470" version_string="1.0.4"><![CDATA[Awards]]></phrase>
+  <phrase title="option.maPostbitLimit" version_id="1000470" version_string="1.0.4"><![CDATA[Maximum awards shown in posts]]></phrase>
+  <phrase title="option.maRecentLimit" version_id="1000470" version_string="1.0.4"><![CDATA[Recent winners on the awards page]]></phrase>
+  <phrase title="option_explain.maPostbitLimit" version_id="1000470" version_string="1.0.4"><![CDATA[The number of award icons shown under a member's avatar in posts. Set to 0 to hide awards in posts.]]></phrase>
+  <phrase title="option_explain.maRecentLimit" version_id="1000470" version_string="1.0.4"><![CDATA[How many of the most recent award grants to list on the public awards page.]]></phrase>
+  <phrase title="option_group.memberAwards" version_id="1000470" version_string="1.0.4"><![CDATA[Member awards]]></phrase>
+  <phrase title="option_group_description.memberAwards" version_id="1000470" version_string="1.0.4"><![CDATA[Options for the manually granted member awards system.]]></phrase>
+  <phrase title="permission.memberAwards_grant" version_id="1000470" version_string="1.0.4"><![CDATA[Grant and revoke awards]]></phrase>
+  <phrase title="permission.memberAwards_view" version_id="1000470" version_string="1.0.4"><![CDATA[View awards]]></phrase>
+  <phrase title="permission_interface.memberAwards" version_id="1000470" version_string="1.0.4"><![CDATA[Member awards permissions]]></phrase>
 </phrases>

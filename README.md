@@ -22,7 +22,7 @@ Manually granted member awards. XenForo's built-in trophies are automatic; these
 | --- | --- |
 | Member awards > View awards | Every group that can view the forum |
 | Member awards > Grant and revoke awards | Administrators and Moderators groups |
-| Admin permission: Manage member awards | Super admins, plus any admin you assign it to |
+| Admin CP pages | Any admin with "Manage trophies" or "Manage member awards" |
 
 ## Install
 
