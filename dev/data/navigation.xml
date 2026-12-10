@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <navigation>
-  <navigation navigation_id="memberAwards" parent_navigation_id="members" display_order="200" navigation_type_id="basic" enabled="1"><![CDATA[{"link":"{{ link('awards') }}","display_condition":"$xf.visitor.hasPermission('memberAwards', 'view')","extra_attributes":[]}]]></navigation>
+  <navigation_entry navigation_id="memberAwards" parent_navigation_id="members" display_order="200" navigation_type_id="basic" enabled="1"><![CDATA[{"link":"{{ link('awards') }}","display_condition":"$xf.visitor.hasPermission('memberAwards', 'view')","extra_attributes":[]}]]></navigation_entry>
 </navigation>

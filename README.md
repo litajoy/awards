@@ -4,11 +4,11 @@ Manually granted member awards. XenForo's built-in trophies are automatic; these
 
 ## Features (v1.0.0)
 
-- **Award types** (Admin CP > Users > Member awards): title, description, Font Awesome icon or image, optional points, display order, enabled toggle.
+- **Award types** (Admin CP > Users > User customization > Member awards): title, description, Font Awesome icon or image, optional points, display order, enabled toggle.
   - **Permanent**: stays until revoked.
   - **Expiring**: has a default duration in days. Staff can override per grant (never, N days, or a specific date). Expired awards stop displaying right away and the hourly cron marks them inactive.
 - **Granting and revoking**
-  - Admin CP > Users > Member award grants: grant by username with a reason, filter by award/user/status, revoke.
+  - Admin CP > Users > User customization > Member award grants: grant by username with a reason, filter by award/user/status, revoke.
   - On the front end, members with the *Grant and revoke awards* permission get a **Grant award** button and **Revoke** links on a member's **Awards** profile tab.
 - **Display**
   - Award icons under the avatar in posts (the limit is set in Options > Member awards, and 0 hides them). An award won more than once shows a count badge.

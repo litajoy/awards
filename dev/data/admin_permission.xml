@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <admin_permission>
-  <permission admin_permission_id="memberAwards" display_order="1200"/>
+  <admin_permission admin_permission_id="memberAwards" display_order="1200"/>
 </admin_permission>
