@@ -134,5 +134,7 @@ class Setup extends AbstractSetup
 		$db->delete('xf_permission_entry_content', 'permission_group_id = ?', 'memberAwards');
 		$db->delete('xf_user_alert', 'content_type = ?', 'ma_user_award');
 		$db->delete('xf_data_registry', 'data_key = ?', 'maAwards');
+
+		\XF\Util\File::deleteAbstractedDirectory('data://ma_awards');
 	}
 }

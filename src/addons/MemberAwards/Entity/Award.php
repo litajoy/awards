@@ -107,6 +107,11 @@ class Award extends Entity
 
 		$this->getAwardRepo()->rebuildAwardCache();
 
+		foreach (['png', 'jpg', 'jpeg', 'gif', 'webp'] AS $ext)
+		{
+			\XF\Util\File::deleteFromAbstractedPath('data://ma_awards/' . $this->award_id . '.' . $ext);
+		}
+
 		if ($userIds)
 		{
 			\XF::app()->jobManager()->enqueue('MemberAwards:UserAwardCache', ['user_ids' => $userIds]);

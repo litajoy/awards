@@ -9,7 +9,7 @@
 	<xf:button href="{{ link('member-awards/delete', $award) }}" icon="delete" overlay="true" />
 </xf:pageaction>
 
-<xf:form action="{{ link('member-awards/save', $award) }}" ajax="true" class="block">
+<xf:form action="{{ link('member-awards/save', $award) }}" ajax="true" upload="true" class="block">
 	<div class="block-container">
 		<div class="block-body">
 			<xf:textboxrow name="title" value="{$award.title}" maxlength="{{ max_length($award, 'title') }}"
@@ -19,14 +19,23 @@
 				label="{{ phrase('description') }}"
 				explain="{{ phrase('ma_award_description_explain') }}" />
 
-			<xf:radiorow name="icon_type" value="{$award.icon_type}" label="{{ phrase('ma_icon') }}">
+			<xf:radiorow name="icon_type" value="{{ $award.isInsert() ? 'upload' : $award.icon_type }}" label="{{ phrase('ma_icon') }}">
+				<xf:option value="upload" label="{{ phrase('ma_icon_upload') }}">
+					<xf:dependent>
+						<xf:if is="$award.isUpdate() && $award.icon_type == 'image'">
+							<div style="margin-bottom: 6px;"><img src="{{ base_url($award.icon_value) }}" alt="" style="max-width: 64px; max-height: 64px; vertical-align: middle;" /> <span class="u-muted">{{ phrase('ma_current_image') }}</span></div>
+						</xf:if>
+						<xf:upload name="icon_upload" accept=".png,.jpg,.jpeg,.gif,.webp" />
+						<p class="formRow-explain">{{ phrase('ma_icon_upload_explain') }}</p>
+					</xf:dependent>
+				</xf:option>
 				<xf:option value="fa" label="{{ phrase('ma_icon_font_awesome') }}">
 					<xf:dependent>
 						<xf:textbox name="icon_fa" value="{{ $award.icon_type == 'fa' ? $award.icon_value : 'fa-trophy' }}" />
 						<p class="formRow-explain">{{ phrase('ma_icon_font_awesome_explain') }}</p>
 					</xf:dependent>
 				</xf:option>
-				<xf:option value="image" label="{{ phrase('ma_icon_image') }}">
+				<xf:option value="image" label="{{ phrase('ma_icon_image_url') }}">
 					<xf:dependent>
 						<xf:textbox name="icon_image" value="{{ $award.icon_type == 'image' ? $award.icon_value : '' }}" dir="ltr" />
 						<p class="formRow-explain">{{ phrase('ma_icon_image_explain') }}</p>

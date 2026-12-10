@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <templates>
-  <template type="admin" title="ma_award_edit" version_id="1000670" version_string="1.0.6"><![CDATA[<xf:if is="$award.isInsert()">
+  <template type="admin" title="ma_award_edit" version_id="1000770" version_string="1.0.7"><![CDATA[<xf:if is="$award.isInsert()">
 	<xf:title>{{ phrase('ma_add_award') }}</xf:title>
 <xf:else />
 	<xf:title>{{ phrase('ma_edit_award_colon') }} {$award.title}</xf:title>
@@ -11,7 +11,7 @@
 	<xf:button href="{{ link('member-awards/delete', $award) }}" icon="delete" overlay="true" />
 </xf:pageaction>
 
-<xf:form action="{{ link('member-awards/save', $award) }}" ajax="true" class="block">
+<xf:form action="{{ link('member-awards/save', $award) }}" ajax="true" upload="true" class="block">
 	<div class="block-container">
 		<div class="block-body">
 			<xf:textboxrow name="title" value="{$award.title}" maxlength="{{ max_length($award, 'title') }}"
@@ -21,14 +21,23 @@
 				label="{{ phrase('description') }}"
 				explain="{{ phrase('ma_award_description_explain') }}" />
 
-			<xf:radiorow name="icon_type" value="{$award.icon_type}" label="{{ phrase('ma_icon') }}">
+			<xf:radiorow name="icon_type" value="{{ $award.isInsert() ? 'upload' : $award.icon_type }}" label="{{ phrase('ma_icon') }}">
+				<xf:option value="upload" label="{{ phrase('ma_icon_upload') }}">
+					<xf:dependent>
+						<xf:if is="$award.isUpdate() && $award.icon_type == 'image'">
+							<div style="margin-bottom: 6px;"><img src="{{ base_url($award.icon_value) }}" alt="" style="max-width: 64px; max-height: 64px; vertical-align: middle;" /> <span class="u-muted">{{ phrase('ma_current_image') }}</span></div>
+						</xf:if>
+						<xf:upload name="icon_upload" accept=".png,.jpg,.jpeg,.gif,.webp" />
+						<p class="formRow-explain">{{ phrase('ma_icon_upload_explain') }}</p>
+					</xf:dependent>
+				</xf:option>
 				<xf:option value="fa" label="{{ phrase('ma_icon_font_awesome') }}">
 					<xf:dependent>
 						<xf:textbox name="icon_fa" value="{{ $award.icon_type == 'fa' ? $award.icon_value : 'fa-trophy' }}" />
 						<p class="formRow-explain">{{ phrase('ma_icon_font_awesome_explain') }}</p>
 					</xf:dependent>
 				</xf:option>
-				<xf:option value="image" label="{{ phrase('ma_icon_image') }}">
+				<xf:option value="image" label="{{ phrase('ma_icon_image_url') }}">
 					<xf:dependent>
 						<xf:textbox name="icon_image" value="{{ $award.icon_type == 'image' ? $award.icon_value : '' }}" dir="ltr" />
 						<p class="formRow-explain">{{ phrase('ma_icon_image_explain') }}</p>
@@ -66,7 +75,7 @@
 	</div>
 </xf:form>
 ]]></template>
-  <template type="admin" title="ma_award_list" version_id="1000670" version_string="1.0.6"><![CDATA[<xf:title>{{ phrase('ma_member_awards') }}</xf:title>
+  <template type="admin" title="ma_award_list" version_id="1000770" version_string="1.0.7"><![CDATA[<xf:title>{{ phrase('ma_member_awards') }}</xf:title>
 
 <xf:pageaction>
 	<div class="buttonGroup">
@@ -116,7 +125,7 @@
 	<div class="blockMessage">{{ phrase('ma_no_awards_have_been_created_yet') }}</div>
 </xf:if>
 ]]></template>
-  <template type="admin" title="ma_award_rebuild" version_id="1000670" version_string="1.0.6"><![CDATA[<xf:title>{{ phrase('ma_rebuild_caches') }}</xf:title>
+  <template type="admin" title="ma_award_rebuild" version_id="1000770" version_string="1.0.7"><![CDATA[<xf:title>{{ phrase('ma_rebuild_caches') }}</xf:title>
 
 <xf:form action="{{ link('member-awards/rebuild-caches') }}" class="block">
 	<div class="block-container">
@@ -127,7 +136,7 @@
 	</div>
 </xf:form>
 ]]></template>
-  <template type="admin" title="ma_grant_edit" version_id="1000670" version_string="1.0.6"><![CDATA[<xf:title>{{ phrase('ma_grant_award') }}</xf:title>
+  <template type="admin" title="ma_grant_edit" version_id="1000770" version_string="1.0.7"><![CDATA[<xf:title>{{ phrase('ma_grant_award') }}</xf:title>
 
 <xf:if is="$awards is empty">
 	<div class="blockMessage">{{ phrase('ma_no_awards_have_been_created_yet') }}</div>
@@ -173,7 +182,7 @@
 </xf:form>
 </xf:if>
 ]]></template>
-  <template type="admin" title="ma_grant_list" version_id="1000670" version_string="1.0.6"><![CDATA[<xf:title>{{ phrase('ma_award_grants') }}</xf:title>
+  <template type="admin" title="ma_grant_list" version_id="1000770" version_string="1.0.7"><![CDATA[<xf:title>{{ phrase('ma_award_grants') }}</xf:title>
 
 <xf:pageaction>
 	<xf:button href="{{ link('member-award-grants/add', null, {'award_id': $filters.award_id}) }}" icon="add">{{ phrase('ma_grant_award') }}</xf:button>
@@ -258,12 +267,12 @@
 	<div class="blockMessage">{{ phrase('ma_no_awards_have_been_granted_yet') }}</div>
 </xf:if>
 ]]></template>
-  <template type="public" title="alert_ma_user_award_award" version_id="1000670" version_string="1.0.6"><![CDATA[{{ phrase('ma_x_gave_you_the_award_y', {
+  <template type="public" title="alert_ma_user_award_award" version_id="1000770" version_string="1.0.7"><![CDATA[{{ phrase('ma_x_gave_you_the_award_y', {
 	'name': username_link($user, false, {'defaultname': $alert.username}),
 	'award': '<a href="' . link('awards', $content.Award) . '" class="fauxBlockLink-blockLink">' . $extra.award_title . '</a>'
 }) }}
 ]]></template>
-  <template type="public" title="ma_award_macros" version_id="1000670" version_string="1.0.6"><![CDATA[<xf:macro id="icon" arg-award="!" arg-size="m">
+  <template type="public" title="ma_award_macros" version_id="1000770" version_string="1.0.7"><![CDATA[<xf:macro id="icon" arg-award="!" arg-size="m">
 	<span class="maAwardIcon maAwardIcon--{$size}">
 		<xf:if is="$award.icon_type == 'image'">
 			<img src="{{ base_url($award.icon_value) }}" alt="{$award.title}" loading="lazy" />
@@ -310,7 +319,7 @@
 	</xf:if>
 </xf:macro>
 ]]></template>
-  <template type="public" title="ma_award_view" version_id="1000670" version_string="1.0.6"><![CDATA[<xf:title page="{$page}">{$award.title}</xf:title>
+  <template type="public" title="ma_award_view" version_id="1000770" version_string="1.0.7"><![CDATA[<xf:title page="{$page}">{$award.title}</xf:title>
 <xf:breadcrumb href="{{ link('awards') }}">{{ phrase('ma_awards') }}</xf:breadcrumb>
 <xf:css src="ma_awards.less" />
 
@@ -366,7 +375,7 @@
 		wrapperclass="block-outer block-outer--after" />
 </div>
 ]]></template>
-  <template type="public" title="ma_awards.less" version_id="1000670" version_string="1.0.6"><![CDATA[.maAwardIcon
+  <template type="public" title="ma_awards.less" version_id="1000770" version_string="1.0.7"><![CDATA[.maAwardIcon
 {
 	display: inline-flex;
 	align-items: center;
@@ -446,7 +455,7 @@
 	align-items: center;
 }
 ]]></template>
-  <template type="public" title="ma_awards_index" version_id="1000670" version_string="1.0.6"><![CDATA[<xf:title>{{ phrase('ma_awards') }}</xf:title>
+  <template type="public" title="ma_awards_index" version_id="1000770" version_string="1.0.7"><![CDATA[<xf:title>{{ phrase('ma_awards') }}</xf:title>
 <xf:css src="ma_awards.less" />
 
 <xf:if is="$recent is not empty">
@@ -520,7 +529,7 @@
 	</div>
 </div>
 ]]></template>
-  <template type="public" title="ma_grant_award" version_id="1000670" version_string="1.0.6"><![CDATA[<xf:title>{{ phrase('ma_grant_award_to_x', {'name': $user.username}) }}</xf:title>
+  <template type="public" title="ma_grant_award" version_id="1000770" version_string="1.0.7"><![CDATA[<xf:title>{{ phrase('ma_grant_award_to_x', {'name': $user.username}) }}</xf:title>
 
 <xf:form action="{{ link('members/ma-grant-award', $user) }}" ajax="true" class="block">
 	<div class="block-container">
@@ -556,7 +565,7 @@
 	</div>
 </xf:form>
 ]]></template>
-  <template type="public" title="ma_member_awards" version_id="1000670" version_string="1.0.6"><![CDATA[<xf:css src="ma_awards.less" />
+  <template type="public" title="ma_member_awards" version_id="1000770" version_string="1.0.7"><![CDATA[<xf:css src="ma_awards.less" />
 
 <div class="block">
 	<div class="block-container">

@@ -3,6 +3,7 @@
 namespace MemberAwards\Admin\Controller;
 
 use XF\Admin\Controller\AbstractController;
+use XF\Mvc\FormAction;
 use XF\Mvc\ParameterBag;
 
 class Award extends AbstractController
@@ -60,13 +61,77 @@ class Award extends AbstractController
 			'display_order' => 'uint',
 			'active' => 'bool',
 		]);
-		$input['icon_value'] = $input['icon_type'] === 'image'
-			? $this->filter('icon_image', 'str')
-			: $this->filter('icon_fa', 'str');
+
+		$upload = null;
+		if ($input['icon_type'] === 'upload')
+		{
+			$upload = $this->request->getFile('icon_upload', false, false);
+			$input['icon_type'] = 'image';
+
+			if ($upload)
+			{
+				// Placeholder until the file is stored under the award's id below.
+				$input['icon_value'] = $award->icon_type === 'image' && $award->icon_value ? $award->icon_value : 'pending';
+			}
+			else if ($award->isUpdate() && $award->icon_type === 'image' && $award->icon_value)
+			{
+				// Editing without choosing a new file keeps the current image.
+				$input['icon_value'] = $award->icon_value;
+			}
+			else
+			{
+				$input['icon_value'] = '';
+				$form->logError(\XF::phrase('ma_please_choose_image_to_upload'), 'icon_upload');
+			}
+		}
+		else
+		{
+			$input['icon_value'] = $input['icon_type'] === 'image'
+				? $this->filter('icon_image', 'str')
+				: $this->filter('icon_fa', 'str');
+		}
+
+		if ($upload)
+		{
+			$form->validate(function (FormAction $form) use ($upload)
+			{
+				$upload->setAllowedExtensions(['png', 'jpg', 'jpeg', 'gif', 'webp']);
+				if (!$upload->isValid($errors))
+				{
+					foreach ((array)$errors AS $error)
+					{
+						$form->logError($error, "icon_upload");
+					}
+				}
+			});
+		}
 
 		$form->basicEntitySave($award, $input);
 
+		if ($upload)
+		{
+			$form->complete(function () use ($award, $upload)
+			{
+				$this->storeUploadedIcon($award, $upload);
+			});
+		}
+
 		return $form;
+	}
+
+	protected function storeUploadedIcon(\MemberAwards\Entity\Award $award, \XF\Http\Upload $upload)
+	{
+		$source = $upload->getTempFile();
+		$processed = \MemberAwards\Util\IconImage::process($source);
+
+		$extension = $processed ? 'png' : strtolower($upload->getExtension());
+		$path = 'ma_awards/' . $award->award_id . '.' . $extension;
+
+		\XF\Util\File::copyFileToAbstractedPath($processed ?: $source, 'data://' . $path);
+
+		$award->icon_type = 'image';
+		$award->icon_value = $this->app->applyExternalDataUrl($path) . '?v=' . \XF::$time;
+		$award->save();
 	}
 
 	public function actionSave(ParameterBag $params)
