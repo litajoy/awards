@@ -1,0 +1,35 @@
+<xf:title>{{ phrase('ma_grant_award_to_x', {'name': $user.username}) }}</xf:title>
+
+<xf:form action="{{ link('members/ma-grant-award', $user) }}" ajax="true" class="block">
+	<div class="block-container">
+		<div class="block-body">
+			<xf:selectrow name="award_id" label="{{ phrase('ma_award') }}">
+				<xf:foreach loop="$awards" value="$award">
+					<xf:option value="{$award.award_id}">{$award.title} ({{ $award.award_type == 'expiring' ? ($award.default_duration_days ? phrase('ma_expires_after_x_days', {'days': $award.default_duration_days}) : phrase('ma_expiring')) : phrase('ma_permanent') }})</xf:option>
+				</xf:foreach>
+			</xf:selectrow>
+
+			<xf:textarearow name="reason" autosize="true" label="{{ phrase('reason') }}"
+				explain="{{ phrase('ma_reason_explain') }}" />
+
+			<xf:radiorow name="expiry_mode" value="default" label="{{ phrase('ma_expiry') }}">
+				<xf:option value="default" label="{{ phrase('ma_use_award_default') }}" hint="{{ phrase('ma_use_award_default_explain') }}" />
+				<xf:option value="never" label="{{ phrase('ma_never_expires') }}" />
+				<xf:option value="days" label="{{ phrase('ma_expires_after') }}">
+					<xf:dependent>
+						<div class="inputGroup">
+							<xf:numberbox name="expiry_days" value="30" min="1" />
+							<span class="inputGroup-text">{{ phrase('ma_days') }}</span>
+						</div>
+					</xf:dependent>
+				</xf:option>
+				<xf:option value="date" label="{{ phrase('ma_expires_on') }}">
+					<xf:dependent>
+						<xf:dateinput name="expiry_date" />
+					</xf:dependent>
+				</xf:option>
+			</xf:radiorow>
+		</div>
+		<xf:submitrow icon="save" submit="{{ phrase('ma_grant_award') }}" />
+	</div>
+</xf:form>

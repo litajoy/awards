@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<permissions>
+  <permission permission_group_id="memberAwards" permission_id="grant" permission_type="flag" interface_group_id="memberAwards" display_order="20"/>
+  <permission permission_group_id="memberAwards" permission_id="view" permission_type="flag" interface_group_id="memberAwards" display_order="10"/>
+</permissions>

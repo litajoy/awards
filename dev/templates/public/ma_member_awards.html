@@ -1,0 +1,57 @@
+<xf:css src="ma_awards.less" />
+
+<div class="block">
+	<div class="block-container">
+		<xf:if is="$canGrant">
+			<div class="block-body block-row block-row--separated">
+				<xf:button href="{{ link('members/ma-grant-award', $user) }}" overlay="true" icon="add">{{ phrase('ma_grant_award') }}</xf:button>
+			</div>
+		</xf:if>
+		<xf:if is="$userAwards is not empty">
+			<xf:if is="$user.ma_award_points">
+				<div class="block-body block-row block-row--separated u-muted">
+					{{ phrase('ma_total_award_points:') }} <strong>{{ number($user.ma_award_points) }}</strong>
+				</div>
+			</xf:if>
+			<ol class="block-body">
+				<xf:foreach loop="$userAwards" value="$userAward">
+					<li class="block-row block-row--separated {{ $userAward.is_expired ? 'maAwardRow--expired' : '' }}">
+						<div class="contentRow">
+							<div class="contentRow-figure">
+								<a href="{{ link('awards', $userAward.Award) }}"><xf:macro id="ma_award_macros::icon" arg-award="{$userAward.Award}" arg-size="l" /></a>
+							</div>
+							<div class="contentRow-main">
+								<h3 class="contentRow-header">
+									<a href="{{ link('awards', $userAward.Award) }}">{$userAward.Award.title}</a>
+									<xf:if is="$userAward.is_expired"><span class="label label--subtle">{{ phrase('ma_expired') }}</span></xf:if>
+								</h3>
+								<xf:if is="$userAward.reason">
+									<div class="contentRow-snippet">{{ structured_text($userAward.reason) }}</div>
+								</xf:if>
+								<div class="contentRow-minor">
+									<ul class="listInline listInline--bullet">
+										<li>{{ phrase('ma_awarded') }} <xf:date time="{$userAward.given_date}" /></li>
+										<xf:if is="$userAward.given_by_username">
+											<li>{{ phrase('ma_by_x', {'name': $userAward.given_by_username}) }}</li>
+										</xf:if>
+										<xf:if is="$userAward.expiry_date && !$userAward.is_expired">
+											<li>{{ phrase('ma_expires:') }} <xf:date time="{$userAward.expiry_date}" /></li>
+										</xf:if>
+										<xf:if is="$userAward.Award.points">
+											<li>{{ phrase('ma_x_points', {'points': number($userAward.Award.points)}) }}</li>
+										</xf:if>
+										<xf:if is="$canGrant">
+											<li><a href="{{ link('award-grants/revoke', $userAward) }}" data-xf-click="overlay">{{ phrase('ma_revoke') }}</a></li>
+										</xf:if>
+									</ul>
+								</div>
+							</div>
+						</div>
+					</li>
+				</xf:foreach>
+			</ol>
+		<xf:else />
+			<div class="block-body block-row">{{ phrase('ma_x_has_no_awards', {'name': $user.username}) }}</div>
+		</xf:if>
+	</div>
+</div>

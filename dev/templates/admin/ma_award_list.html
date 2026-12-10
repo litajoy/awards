@@ -1,0 +1,39 @@
+<xf:title>{{ phrase('ma_member_awards') }}</xf:title>
+
+<xf:pageaction>
+	<div class="buttonGroup">
+		<xf:button href="{{ link('member-awards/add') }}" icon="add">{{ phrase('ma_add_award') }}</xf:button>
+		<xf:button href="{{ link('member-award-grants/add') }}" icon="add">{{ phrase('ma_grant_award') }}</xf:button>
+		<xf:button href="{{ link('member-awards/rebuild-caches') }}" overlay="true">{{ phrase('ma_rebuild_caches') }}</xf:button>
+	</div>
+</xf:pageaction>
+
+<xf:if is="$awards is not empty">
+	<xf:form action="{{ link('member-awards/toggle') }}" class="block" ajax="true">
+		<div class="block-container">
+			<div class="block-body">
+				<xf:datalist>
+					<xf:foreach loop="$awards" value="$award">
+						<xf:datarow rowclass="{{ $award.active ? '' : 'dataList-row--disabled' }}">
+							<xf:main href="{{ link('member-awards/edit', $award) }}" label="{$award.title}"
+								hint="{{ $award.award_type == 'expiring' ? phrase('ma_expiring') : phrase('ma_permanent') }}"
+								explain="{{ phrase('ma_x_current_holders', {'count': number($holderCounts.{$award.award_id})}) }}" />
+							<xf:cell href="{{ link('member-award-grants', null, {'award_id': $award.award_id}) }}" class="dataList-cell--action dataList-cell--alt">
+								{{ phrase('ma_grants') }}
+							</xf:cell>
+							<xf:toggle name="active[{$award.award_id}]" selected="$award.active"
+								class="dataList-cell--separated" submit="true"
+								tooltip="{{ phrase('enable_disable_x', {'title': $award.title}) }}" />
+							<xf:delete href="{{ link('member-awards/delete', $award) }}" />
+						</xf:datarow>
+					</xf:foreach>
+				</xf:datalist>
+			</div>
+			<div class="block-footer">
+				<span class="block-footer-counter">{{ display_totals($awards) }}</span>
+			</div>
+		</div>
+	</xf:form>
+<xf:else />
+	<div class="blockMessage">{{ phrase('ma_no_awards_have_been_created_yet') }}</div>
+</xf:if>

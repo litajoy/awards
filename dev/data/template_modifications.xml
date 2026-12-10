@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<template_modifications>
+  <modification type="public" template="member_view" modification_key="ma_member_view_pane" description="Member awards: profile tab pane" execution_order="10" enabled="1" action="str_replace">
+    <find><![CDATA[<!--[XF:tab_panes:end]-->]]></find>
+    <replace><![CDATA[<xf:macro id="ma_award_macros::profile_pane" arg-user="{$user}" />
+$0]]></replace>
+  </modification>
+  <modification type="public" template="member_view" modification_key="ma_member_view_tab" description="Member awards: profile tab" execution_order="10" enabled="1" action="str_replace">
+    <find><![CDATA[<!--[XF:tabs:end]-->]]></find>
+    <replace><![CDATA[<xf:macro id="ma_award_macros::profile_tab" arg-user="{$user}" />
+$0]]></replace>
+  </modification>
+  <modification type="public" template="message_macros" modification_key="ma_message_macros_postbit" description="Member awards: icons under the avatar in posts" execution_order="10" enabled="1" action="preg_replace">
+    <find><![CDATA[#(<xf:userbanners user="\$user"[^>]*/>)#s]]></find>
+    <replace><![CDATA[$1
+<xf:macro id="ma_award_macros::postbit_awards" arg-user="{$user}" />]]></replace>
+  </modification>
+</template_modifications>

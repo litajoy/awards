@@ -1,0 +1,84 @@
+<xf:title>{{ phrase('ma_award_grants') }}</xf:title>
+
+<xf:pageaction>
+	<xf:button href="{{ link('member-award-grants/add', null, {'award_id': $filters.award_id}) }}" icon="add">{{ phrase('ma_grant_award') }}</xf:button>
+</xf:pageaction>
+
+<xf:form action="{{ link('member-award-grants') }}" method="get" class="block">
+	<div class="block-container">
+		<div class="block-body">
+			<xf:formrow label="{{ phrase('ma_filter') }}" rowtype="input">
+				<div class="inputGroup inputGroup--auto">
+					<xf:select name="award_id" value="{$filters.award_id}">
+						<xf:option value="0">{{ phrase('ma_all_awards') }}</xf:option>
+						<xf:foreach loop="$awards" value="$award">
+							<xf:option value="{$award.award_id}">{$award.title}</xf:option>
+						</xf:foreach>
+					</xf:select>
+					<span class="inputGroup-splitter"></span>
+					<xf:textbox name="username" value="{$filters.username}" ac="single" placeholder="{{ phrase('user_name') }}" />
+					<span class="inputGroup-splitter"></span>
+					<xf:select name="status" value="{$filters.status}">
+						<xf:option value="">{{ phrase('ma_any_status') }}</xf:option>
+						<xf:option value="active">{{ phrase('ma_active') }}</xf:option>
+						<xf:option value="expired">{{ phrase('ma_expired') }}</xf:option>
+					</xf:select>
+					<span class="inputGroup-splitter"></span>
+					<xf:button type="submit" icon="search">{{ phrase('ma_filter') }}</xf:button>
+				</div>
+			</xf:formrow>
+		</div>
+	</div>
+</xf:form>
+
+<xf:if is="$userAwards is not empty">
+	<div class="block">
+		<div class="block-container">
+			<div class="block-body">
+				<xf:datalist data-xf-init="responsive-data-list">
+					<xf:datarow rowtype="header">
+						<xf:cell>{{ phrase('user') }}</xf:cell>
+						<xf:cell>{{ phrase('ma_award') }}</xf:cell>
+						<xf:cell>{{ phrase('ma_awarded') }}</xf:cell>
+						<xf:cell>{{ phrase('ma_expires') }}</xf:cell>
+						<xf:cell>{{ phrase('reason') }}</xf:cell>
+						<xf:cell>&nbsp;</xf:cell>
+					</xf:datarow>
+					<xf:foreach loop="$userAwards" value="$userAward">
+						<xf:datarow rowclass="{{ $userAward.is_expired ? 'dataList-row--disabled' : '' }}">
+							<xf:cell href="{{ $userAward.User ? link('users/edit', $userAward.User) : '' }}">
+								{{ $userAward.User ? $userAward.User.username : phrase('ma_unknown_member') }}
+							</xf:cell>
+							<xf:cell href="{{ $userAward.Award ? link('member-awards/edit', $userAward.Award) : '' }}">
+								{{ $userAward.Award ? $userAward.Award.title : '' }}
+							</xf:cell>
+							<xf:cell>
+								<xf:date time="{$userAward.given_date}" />
+								<xf:if is="$userAward.given_by_username"><div class="u-muted">{{ phrase('ma_by_x', {'name': $userAward.given_by_username}) }}</div></xf:if>
+							</xf:cell>
+							<xf:cell>
+								<xf:if is="$userAward.is_expired">
+									{{ phrase('ma_expired') }}
+								<xf:elseif is="$userAward.expiry_date" />
+									<xf:date time="{$userAward.expiry_date}" />
+								<xf:else />
+									{{ phrase('ma_never') }}
+								</xf:if>
+							</xf:cell>
+							<xf:cell>{{ snippet($userAward.reason, 100) }}</xf:cell>
+							<xf:delete href="{{ link('member-award-grants/delete', $userAward) }}" tooltip="{{ phrase('ma_revoke') }}" />
+						</xf:datarow>
+					</xf:foreach>
+				</xf:datalist>
+			</div>
+			<div class="block-footer">
+				<span class="block-footer-counter">{{ display_totals($userAwards, $total) }}</span>
+			</div>
+		</div>
+		<xf:pagenav page="{$page}" perpage="{$perPage}" total="{$total}"
+			link="member-award-grants" params="{$linkFilters}"
+			wrapperclass="block-outer block-outer--after" />
+	</div>
+<xf:else />
+	<div class="blockMessage">{{ phrase('ma_no_awards_have_been_granted_yet') }}</div>
+</xf:if>

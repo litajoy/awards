@@ -1,0 +1,46 @@
+<xf:macro id="icon" arg-award="!" arg-size="m">
+	<span class="maAwardIcon maAwardIcon--{$size}">
+		<xf:if is="$award.icon_type == 'image'">
+			<img src="{{ base_url($award.icon_value) }}" alt="{$award.title}" loading="lazy" />
+		<xf:else />
+			<xf:fa icon="{$award.icon_value}" />
+		</xf:if>
+	</span>
+</xf:macro>
+
+<xf:macro id="postbit_awards" arg-user="!">
+	<xf:if is="$user && $user.user_id && $xf.options.maPostbitLimit > 0 && $xf.visitor.hasPermission('memberAwards', 'view')">
+		<xf:set var="$maAwards" value="{$user.ma_awards}" />
+		<xf:if is="$maAwards is not empty">
+			<xf:css src="ma_awards.less" />
+			<div class="maPostbitAwards">
+				<xf:foreach loop="$maAwards" value="$entry" i="$i">
+					<xf:if is="$i <= $xf.options.maPostbitLimit">
+						<a href="{{ link('awards', $entry.award) }}" class="maPostbitAwards-award"
+							data-xf-init="tooltip" title="{$entry.award.title}{{ $entry.count > 1 ? ' x' . $entry.count : '' }}">
+							<xf:macro id="icon" arg-award="{$entry.award}" arg-size="s" />
+							<xf:if is="$entry.count > 1"><span class="maPostbitAwards-count">{$entry.count}</span></xf:if>
+						</a>
+					</xf:if>
+				</xf:foreach>
+				<xf:if is="count($maAwards) > $xf.options.maPostbitLimit">
+					<a href="{{ link('members', $user) }}#ma-awards" class="maPostbitAwards-more">+{{ count($maAwards) - $xf.options.maPostbitLimit }}</a>
+				</xf:if>
+			</div>
+		</xf:if>
+	</xf:if>
+</xf:macro>
+
+<xf:macro id="profile_tab" arg-user="!">
+	<xf:if is="$xf.visitor.hasPermission('memberAwards', 'view')">
+		<a href="{{ link('members/ma-awards', $user) }}" class="tabs-tab" id="ma-awards" role="tab">{{ phrase('ma_awards') }}</a>
+	</xf:if>
+</xf:macro>
+
+<xf:macro id="profile_pane" arg-user="!">
+	<xf:if is="$xf.visitor.hasPermission('memberAwards', 'view')">
+		<li data-href="{{ link('members/ma-awards', $user) }}" role="tabpanel" aria-labelledby="ma-awards">
+			<div class="blockMessage">{{ phrase('loading...') }}</div>
+		</li>
+	</xf:if>
+</xf:macro>

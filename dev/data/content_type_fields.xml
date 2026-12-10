@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<content_type_fields>
+  <field type="ma_user_award" field_name="alert_handler_class" field_value="MemberAwards\Alert\UserAward"/>
+  <field type="ma_user_award" field_name="entity" field_value="MemberAwards:UserAward"/>
+</content_type_fields>

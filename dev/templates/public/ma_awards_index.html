@@ -1,0 +1,72 @@
+<xf:title>{{ phrase('ma_awards') }}</xf:title>
+<xf:css src="ma_awards.less" />
+
+<xf:if is="$recent is not empty">
+	<div class="block">
+		<div class="block-container">
+			<h2 class="block-header">{{ phrase('ma_recent_winners') }}</h2>
+			<ol class="block-body">
+				<xf:foreach loop="$recent" value="$userAward">
+					<li class="block-row block-row--separated">
+						<div class="contentRow">
+							<div class="contentRow-figure">
+								<xf:avatar user="{$userAward.User}" size="s" />
+							</div>
+							<div class="contentRow-main">
+								<div class="contentRow-extra"><xf:date time="{$userAward.given_date}" /></div>
+								<h3 class="contentRow-header">
+									{{ phrase('ma_x_received_y', {
+										'name': username_link($userAward.User, true),
+										'award': '<a href="' . link('awards', $userAward.Award) . '">' . $userAward.Award.title . '</a>'
+									}) }}
+								</h3>
+								<xf:if is="$userAward.reason">
+									<div class="contentRow-snippet">{{ snippet($userAward.reason, 200) }}</div>
+								</xf:if>
+							</div>
+							<div class="contentRow-figure contentRow-figure--fixedSmall">
+								<a href="{{ link('awards', $userAward.Award) }}"><xf:macro id="ma_award_macros::icon" arg-award="{$userAward.Award}" arg-size="m" /></a>
+							</div>
+						</div>
+					</li>
+				</xf:foreach>
+			</ol>
+		</div>
+	</div>
+</xf:if>
+
+<div class="block">
+	<div class="block-container">
+		<h2 class="block-header">{{ phrase('ma_all_awards') }}</h2>
+		<xf:if is="$awards is not empty">
+			<ol class="block-body">
+				<xf:foreach loop="$awards" value="$award">
+					<li class="block-row block-row--separated">
+						<div class="contentRow">
+							<div class="contentRow-figure">
+								<a href="{{ link('awards', $award) }}"><xf:macro id="ma_award_macros::icon" arg-award="{$award}" arg-size="l" /></a>
+							</div>
+							<div class="contentRow-main">
+								<div class="contentRow-extra contentRow-extra--large">
+									{{ phrase('ma_x_holders', {'count': number($holderCounts.{$award.award_id})}) }}
+								</div>
+								<h3 class="contentRow-header"><a href="{{ link('awards', $award) }}">{$award.title}</a></h3>
+								<xf:if is="$award.description">
+									<div class="contentRow-snippet">{{ structured_text($award.description) }}</div>
+								</xf:if>
+								<div class="contentRow-minor">
+									<ul class="listInline listInline--bullet">
+										<li>{{ $award.award_type == 'expiring' ? phrase('ma_expiring') : phrase('ma_permanent') }}</li>
+										<xf:if is="$award.points"><li>{{ phrase('ma_x_points', {'points': number($award.points)}) }}</li></xf:if>
+									</ul>
+								</div>
+							</div>
+						</div>
+					</li>
+				</xf:foreach>
+			</ol>
+		<xf:else />
+			<div class="block-body block-row">{{ phrase('ma_no_awards_have_been_created_yet') }}</div>
+		</xf:if>
+	</div>
+</div>

@@ -1,0 +1,79 @@
+.maAwardIcon
+{
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	vertical-align: middle;
+	color: @xf-textColorAttention;
+	line-height: 1;
+
+	img
+	{
+		max-width: 100%;
+		max-height: 100%;
+		object-fit: contain;
+	}
+
+	&.maAwardIcon--s { width: 22px; height: 22px; font-size: 18px; }
+	&.maAwardIcon--m { width: 32px; height: 32px; font-size: 24px; }
+	&.maAwardIcon--l { width: 48px; height: 48px; font-size: 36px; }
+	&.maAwardIcon--xl { width: 72px; height: 72px; font-size: 54px; }
+}
+
+.maPostbitAwards
+{
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 3px;
+	margin-top: 6px;
+
+	.maPostbitAwards-award
+	{
+		position: relative;
+		display: inline-flex;
+		text-decoration: none;
+	}
+
+	.maPostbitAwards-count
+	{
+		position: absolute;
+		right: -4px;
+		bottom: -4px;
+		min-width: 14px;
+		padding: 0 2px;
+		border-radius: 7px;
+		background: @xf-paletteAccent3;
+		color: #fff;
+		font-size: 10px;
+		line-height: 14px;
+		text-align: center;
+	}
+
+	.maPostbitAwards-more
+	{
+		font-size: @xf-fontSizeSmaller;
+		align-self: center;
+	}
+}
+
+@media (max-width: @xf-messageSingleColumnWidth)
+{
+	.message-userDetails .maPostbitAwards
+	{
+		justify-content: flex-start;
+		margin-top: 2px;
+	}
+}
+
+.maAwardRow--expired
+{
+	opacity: .55;
+}
+
+.maAwardHeader
+{
+	display: flex;
+	gap: 15px;
+	align-items: center;
+}

@@ -1,0 +1,65 @@
+<xf:if is="$award.isInsert()">
+	<xf:title>{{ phrase('ma_add_award') }}</xf:title>
+<xf:else />
+	<xf:title>{{ phrase('ma_edit_award:') }} {$award.title}</xf:title>
+</xf:if>
+
+<xf:pageaction if="$award.isUpdate()">
+	<xf:button href="{{ link('member-award-grants/add', null, {'award_id': $award.award_id}) }}" icon="add">{{ phrase('ma_grant_award') }}</xf:button>
+	<xf:button href="{{ link('member-awards/delete', $award) }}" icon="delete" overlay="true" />
+</xf:pageaction>
+
+<xf:form action="{{ link('member-awards/save', $award) }}" ajax="true" class="block">
+	<div class="block-container">
+		<div class="block-body">
+			<xf:textboxrow name="title" value="{$award.title}" maxlength="{{ max_length($award, 'title') }}"
+				label="{{ phrase('title') }}" />
+
+			<xf:textarearow name="description" value="{$award.description}" autosize="true"
+				label="{{ phrase('description') }}"
+				explain="{{ phrase('ma_award_description_explain') }}" />
+
+			<xf:radiorow name="icon_type" value="{$award.icon_type}" label="{{ phrase('ma_icon') }}">
+				<xf:option value="fa" label="{{ phrase('ma_icon_font_awesome') }}">
+					<xf:dependent>
+						<xf:textbox name="icon_fa" value="{{ $award.icon_type == 'fa' ? $award.icon_value : 'fa-trophy' }}" />
+						<p class="formRow-explain">{{ phrase('ma_icon_font_awesome_explain') }}</p>
+					</xf:dependent>
+				</xf:option>
+				<xf:option value="image" label="{{ phrase('ma_icon_image') }}">
+					<xf:dependent>
+						<xf:textbox name="icon_image" value="{{ $award.icon_type == 'image' ? $award.icon_value : '' }}" dir="ltr" />
+						<p class="formRow-explain">{{ phrase('ma_icon_image_explain') }}</p>
+					</xf:dependent>
+				</xf:option>
+			</xf:radiorow>
+
+			<xf:numberboxrow name="points" value="{$award.points}" label="{{ phrase('ma_points') }}"
+				explain="{{ phrase('ma_points_explain') }}" />
+
+			<xf:radiorow name="award_type" value="{$award.award_type}" label="{{ phrase('ma_award_type') }}">
+				<xf:option value="permanent" label="{{ phrase('ma_permanent') }}"
+					hint="{{ phrase('ma_permanent_explain') }}" />
+				<xf:option value="expiring" label="{{ phrase('ma_expiring') }}"
+					hint="{{ phrase('ma_expiring_explain') }}">
+					<xf:dependent>
+						<div class="inputGroup">
+							<xf:numberbox name="default_duration_days" value="{$award.default_duration_days}" min="0" />
+							<span class="inputGroup-text">{{ phrase('ma_days') }}</span>
+						</div>
+						<p class="formRow-explain">{{ phrase('ma_default_duration_explain') }}</p>
+					</xf:dependent>
+				</xf:option>
+			</xf:radiorow>
+
+			<xf:numberboxrow name="display_order" value="{$award.display_order}" min="0"
+				label="{{ phrase('display_order') }}" />
+
+			<xf:checkboxrow>
+				<xf:option name="active" selected="$award.active" label="{{ phrase('ma_award_is_active') }}"
+					hint="{{ phrase('ma_award_is_active_explain') }}" />
+			</xf:checkboxrow>
+		</div>
+		<xf:submitrow sticky="true" icon="save" />
+	</div>
+</xf:form>

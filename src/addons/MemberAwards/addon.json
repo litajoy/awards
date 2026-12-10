@@ -1,0 +1,17 @@
+{
+    "legacy_addon_id": "",
+    "title": "Member Awards",
+    "description": "Manually granted member awards (permanent or expiring) with postbit icons, a profile tab, alerts and a public awards page.",
+    "version_id": 1000070,
+    "version_string": "1.0.0",
+    "dev": "",
+    "dev_url": "",
+    "faq_url": "",
+    "support_url": "",
+    "extra_urls": [],
+    "require": {
+        "XF": [2030070, "XenForo 2.3.0+"],
+        "php": ["7.2.0", "PHP 7.2.0+"]
+    },
+    "icon": "fa-trophy"
+}

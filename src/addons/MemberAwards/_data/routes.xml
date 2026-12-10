@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<routes>
+  <route route_type="admin" route_prefix="member-award-grants" format=":int&lt;user_award_id&gt;/" controller="MemberAwards:UserAward" context="memberAwardGrants"/>
+  <route route_type="admin" route_prefix="member-awards" format=":int&lt;award_id,title&gt;/" controller="MemberAwards:Award" context="memberAwards"/>
+  <route route_type="public" route_prefix="award-grants" format=":int&lt;user_award_id&gt;/" controller="MemberAwards:UserAward" context="members"/>
+  <route route_type="public" route_prefix="awards" format=":int&lt;award_id,title&gt;/:page" controller="MemberAwards:Award" context="members"/>
+</routes>

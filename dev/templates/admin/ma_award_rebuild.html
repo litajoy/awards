@@ -1,0 +1,10 @@
+<xf:title>{{ phrase('ma_rebuild_caches') }}</xf:title>
+
+<xf:form action="{{ link('member-awards/rebuild-caches') }}" class="block">
+	<div class="block-container">
+		<div class="block-body">
+			<xf:inforow>{{ phrase('ma_rebuild_caches_explain') }}</xf:inforow>
+		</div>
+		<xf:submitrow submit="{{ phrase('ma_rebuild_now') }}" icon="refresh" />
+	</div>
+</xf:form>

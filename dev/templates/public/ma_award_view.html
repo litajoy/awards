@@ -1,0 +1,55 @@
+<xf:title page="{$page}">{$award.title}</xf:title>
+<xf:breadcrumb href="{{ link('awards') }}">{{ phrase('ma_awards') }}</xf:breadcrumb>
+<xf:css src="ma_awards.less" />
+
+<div class="block">
+	<div class="block-container">
+		<div class="block-body block-row">
+			<div class="maAwardHeader">
+				<xf:macro id="ma_award_macros::icon" arg-award="{$award}" arg-size="xl" />
+				<div>
+					<xf:if is="$award.description">
+						<div>{{ structured_text($award.description) }}</div>
+					</xf:if>
+					<ul class="listInline listInline--bullet u-muted">
+						<li>{{ $award.award_type == 'expiring' ? phrase('ma_expiring') : phrase('ma_permanent') }}</li>
+						<xf:if is="$award.points"><li>{{ phrase('ma_x_points', {'points': number($award.points)}) }}</li></xf:if>
+						<li>{{ phrase('ma_x_holders', {'count': number($total)}) }}</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="block">
+	<div class="block-container">
+		<h2 class="block-header">{{ phrase('ma_current_holders') }}</h2>
+		<xf:if is="$holders is not empty">
+			<ol class="block-body">
+				<xf:foreach loop="$holders" value="$userAward">
+					<li class="block-row block-row--separated">
+						<div class="contentRow">
+							<div class="contentRow-figure"><xf:avatar user="{$userAward.User}" size="s" /></div>
+							<div class="contentRow-main">
+								<div class="contentRow-extra"><xf:date time="{$userAward.given_date}" /></div>
+								<h3 class="contentRow-header"><xf:username user="{$userAward.User}" rich="true" /></h3>
+								<xf:if is="$userAward.reason">
+									<div class="contentRow-snippet">{{ snippet($userAward.reason, 200) }}</div>
+								</xf:if>
+								<xf:if is="$userAward.expiry_date">
+									<div class="contentRow-minor">{{ phrase('ma_expires:') }} <xf:date time="{$userAward.expiry_date}" /></div>
+								</xf:if>
+							</div>
+						</div>
+					</li>
+				</xf:foreach>
+			</ol>
+		<xf:else />
+			<div class="block-body block-row">{{ phrase('ma_nobody_holds_this_award') }}</div>
+		</xf:if>
+	</div>
+	<xf:pagenav page="{$page}" perpage="{$perPage}" total="{$total}"
+		link="awards" data="{$award}"
+		wrapperclass="block-outer block-outer--after" />
+</div>

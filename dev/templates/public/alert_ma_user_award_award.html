@@ -1,0 +1,4 @@
+{{ phrase('ma_x_gave_you_the_award_y', {
+	'name': username_link($user, false, {'defaultname': $alert.username}),
+	'award': '<a href="' . link('awards', $content.Award) . '" class="fauxBlockLink-blockLink">' . $extra.award_title . '</a>'
+}) }}
