@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<language title="Русский" language_code="ru-RU" text_direction="LTR" export_version="2">
+  <phrase title="admin_navigation.memberAwardGrants" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Выданные награды]]></phrase>
+  <phrase title="admin_navigation.memberAwards" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Награды участников]]></phrase>
+  <phrase title="admin_permission.memberAwards" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Управление наградами участников]]></phrase>
+  <phrase title="alert_opt_out.ma_user_award_award" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Получает награду]]></phrase>
+  <phrase title="cron_entry.memberAwardsExpire" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Истечение срока наград участников]]></phrase>
+  <phrase title="ma_active" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Действующие]]></phrase>
+  <phrase title="ma_add_award" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Добавить награду]]></phrase>
+  <phrase title="ma_alert_member" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Отправить участнику оповещение]]></phrase>
+  <phrase title="ma_all_awards" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Все награды]]></phrase>
+  <phrase title="ma_any_status" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Любой статус]]></phrase>
+  <phrase title="ma_award" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Награда]]></phrase>
+  <phrase title="ma_award_description_explain" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Показывается на странице наград и на странице самой награды.]]></phrase>
+  <phrase title="ma_award_granted" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Награда выдана.]]></phrase>
+  <phrase title="ma_award_grants" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Выданные награды]]></phrase>
+  <phrase title="ma_award_has_no_default_duration" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[У этой награды нет срока по умолчанию. Укажите, когда она истекает.]]></phrase>
+  <phrase title="ma_award_is_active" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Награда активна]]></phrase>
+  <phrase title="ma_award_is_active_explain" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Неактивные награды нельзя выдать, и они скрыты везде, но уже выданные сохраняются.]]></phrase>
+  <phrase title="ma_award_type" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Тип награды]]></phrase>
+  <phrase title="ma_awarded" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Выдана]]></phrase>
+  <phrase title="ma_awards" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Награды]]></phrase>
+  <phrase title="ma_by_x" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[выдал(а) {name}]]></phrase>
+  <phrase title="ma_current_holders" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Текущие обладатели]]></phrase>
+  <phrase title="ma_current_image" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Текущее изображение]]></phrase>
+  <phrase title="ma_days" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[дн.]]></phrase>
+  <phrase title="ma_default_duration_explain" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Срок действия по умолчанию в днях. Укажите 0, чтобы срок или дату выбирали при каждой выдаче.]]></phrase>
+  <phrase title="ma_edit_award_colon" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Редактирование награды:]]></phrase>
+  <phrase title="ma_expired" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Истекла]]></phrase>
+  <phrase title="ma_expires" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Истекает]]></phrase>
+  <phrase title="ma_expires_after" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Истекает через]]></phrase>
+  <phrase title="ma_expires_after_x_days" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[истекает через {days} дн.]]></phrase>
+  <phrase title="ma_expires_colon" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Истекает:]]></phrase>
+  <phrase title="ma_expires_on" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Истекает в конце дня]]></phrase>
+  <phrase title="ma_expiring" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Временная]]></phrase>
+  <phrase title="ma_expiring_explain" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Перестаёт отображаться через заданное время. При выдаче срок можно изменить.]]></phrase>
+  <phrase title="ma_expiry" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Срок действия]]></phrase>
+  <phrase title="ma_expiry_must_be_in_future" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Дата окончания должна быть в будущем.]]></phrase>
+  <phrase title="ma_filter" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Фильтр]]></phrase>
+  <phrase title="ma_grant_award" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Выдать награду]]></phrase>
+  <phrase title="ma_grant_award_to_x" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Выдать награду: {name}]]></phrase>
+  <phrase title="ma_grants" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Выдачи]]></phrase>
+  <phrase title="ma_icon" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Значок]]></phrase>
+  <phrase title="ma_icon_font_awesome" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Значок Font Awesome]]></phrase>
+  <phrase title="ma_icon_font_awesome_explain" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Название значка, например <code>fa-trophy</code>, <code>fa-medal</code> или <code>fa-star</code>. При необходимости добавьте префикс стиля, например <code>fas fa-award</code>.]]></phrase>
+  <phrase title="ma_icon_image_explain" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Ссылка на изображение или путь от корня форума, например <code>data/assets/awards/helper.png</code>. Подойдёт и ссылка из медиагалереи, например <code>index.php?media/medal.123/</code>. Лучше всего выглядят квадратные изображения около 64x64.]]></phrase>
+  <phrase title="ma_icon_image_url" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Ссылка на изображение]]></phrase>
+  <phrase title="ma_icon_upload" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Загрузить с устройства]]></phrase>
+  <phrase title="ma_icon_upload_explain" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[PNG, JPG, GIF или WebP. Прозрачные поля обрезаются, а изображение уменьшается до 128x128 с сохранением прозрачности. Оставьте пустым, чтобы сохранить текущее изображение.]]></phrase>
+  <phrase title="ma_member_awards" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Награды участников]]></phrase>
+  <phrase title="ma_never" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Никогда]]></phrase>
+  <phrase title="ma_never_expires" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Бессрочно]]></phrase>
+  <phrase title="ma_no_awards_have_been_created_yet" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Награды ещё не созданы.]]></phrase>
+  <phrase title="ma_no_awards_have_been_granted_yet" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Подходящих выданных наград не найдено.]]></phrase>
+  <phrase title="ma_nobody_holds_this_award" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Сейчас этой награды ни у кого нет.]]></phrase>
+  <phrase title="ma_permanent" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Постоянная]]></phrase>
+  <phrase title="ma_permanent_explain" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Остаётся у участника, пока её не отзовут.]]></phrase>
+  <phrase title="ma_please_choose_image_to_upload" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Выберите изображение для загрузки.]]></phrase>
+  <phrase title="ma_please_enter_expiry_date" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Выберите дату окончания.]]></phrase>
+  <phrase title="ma_please_enter_number_of_days" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Укажите, через сколько дней истекает награда.]]></phrase>
+  <phrase title="ma_please_enter_valid_icon" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Укажите корректный значок.]]></phrase>
+  <phrase title="ma_points" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Баллы]]></phrase>
+  <phrase title="ma_points_explain" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Необязательно. Баллы суммируются на вкладке «Награды» участника, пока награда действует.]]></phrase>
+  <phrase title="ma_reason_explain" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Видна участнику и на странице наград.]]></phrase>
+  <phrase title="ma_rebuild_caches" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Перестроить кэш наград]]></phrase>
+  <phrase title="ma_rebuild_caches_explain" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Перестраивает кэш списка наград и наград, отображаемых у каждого участника. Обычно он обновляется автоматически.]]></phrase>
+  <phrase title="ma_rebuild_now" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Перестроить]]></phrase>
+  <phrase title="ma_rebuilding_member_awards" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Перестроение наград участников]]></phrase>
+  <phrase title="ma_recent_winners" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Недавние награждённые]]></phrase>
+  <phrase title="ma_requested_award_not_found" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Запрошенная награда не найдена.]]></phrase>
+  <phrase title="ma_revoke" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Отозвать]]></phrase>
+  <phrase title="ma_total_award_points_colon" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Всего баллов за награды:]]></phrase>
+  <phrase title="ma_unknown_member" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Неизвестный участник]]></phrase>
+  <phrase title="ma_use_award_default" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[По умолчанию для награды]]></phrase>
+  <phrase title="ma_use_award_default_explain" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Постоянные награды не истекают. Временные действуют срок по умолчанию.]]></phrase>
+  <phrase title="ma_user_award" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Награда участника]]></phrase>
+  <phrase title="ma_user_awards" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Награды участников]]></phrase>
+  <phrase title="ma_viewing_member_awards" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Просматривает награды участников]]></phrase>
+  <phrase title="ma_x_current_holders" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Обладателей: {count}]]></phrase>
+  <phrase title="ma_x_gave_you_the_award_y" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[{name} вручил(а) вам награду {award}.]]></phrase>
+  <phrase title="ma_x_has_no_awards" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[У {name} пока нет наград.]]></phrase>
+  <phrase title="ma_x_holders" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Обладателей: {count}]]></phrase>
+  <phrase title="ma_x_points" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Баллов: {points}]]></phrase>
+  <phrase title="ma_x_received_y" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[{name} получил(а) награду {award}]]></phrase>
+  <phrase title="nav.memberAwards" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Награды]]></phrase>
+  <phrase title="option.maPostbitLimit" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Максимум наград в сообщениях]]></phrase>
+  <phrase title="option.maRecentLimit" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Недавние награждённые на странице наград]]></phrase>
+  <phrase title="option_explain.maPostbitLimit" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Сколько значков наград показывать под аватаром участника в сообщениях. Укажите 0, чтобы не показывать награды в сообщениях.]]></phrase>
+  <phrase title="option_explain.maRecentLimit" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Сколько последних выданных наград показывать на общей странице наград.]]></phrase>
+  <phrase title="option_group.memberAwards" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Награды участников]]></phrase>
+  <phrase title="option_group_description.memberAwards" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Настройки системы наград, выдаваемых вручную.]]></phrase>
+  <phrase title="permission.memberAwards_grant" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Выдача и отзыв наград]]></phrase>
+  <phrase title="permission.memberAwards_view" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Просмотр наград]]></phrase>
+  <phrase title="permission_interface.memberAwards" addon_id="MemberAwards" version_id="1000770" version_string="1.0.7"><![CDATA[Права наград участников]]></phrase>
+</language>

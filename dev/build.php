@@ -53,6 +53,17 @@ foreach (glob(__DIR__ . '/data/*.xml') AS $f)
 	writeXml("$dataDir/" . basename($f), file_get_contents($f));
 }
 
+// Russian language pack (import via Appearance > Languages > Import, overwriting the Russian language)
+$ru = require __DIR__ . '/phrases_ru.php';
+ksort($ru);
+$x = $head . '<language title="Русский" language_code="ru-RU" text_direction="LTR" export_version="2">' . "\n";
+foreach ($ru AS $title => $text)
+{
+	$x .= '  <phrase title="' . attr($title) . '" addon_id="MemberAwards" version_id="' . $vid . '" version_string="' . attr($vstr) . '">' . cdata($text) . "</phrase>\n";
+}
+if (!is_dir("$root/languages")) mkdir("$root/languages", 0777, true);
+writeXml("$root/languages/ru-RU-member-awards.xml", $x . "</language>\n");
+
 echo "Generated _data for $vstr\n";
 
 if (in_array('--zip', $argv))

@@ -40,3 +40,7 @@ Community nominations and a review queue. `xf_ma_user_award.source` records how 
 - Templates are authored in `dev/templates/{admin,public}/`, phrases in `dev/phrases.php` and other data in `dev/data/`.
 - `php dev/build.php` regenerates `src/addons/MemberAwards/_data/*.xml`. Add `--zip` to also write `releases/MemberAwards-<version>.zip`.
 - For a new version, bump `version_id`/`version_string` in `addon.json`, add any `upgradeXXXXXXXStepN()` methods to `Setup.php`, then rebuild.
+
+## Russian translation
+
+`languages/ru-RU-member-awards.xml` holds Russian text for every phrase. In the Admin CP go to **Appearance > Languages > Import language**, choose the file, pick **Overwrite language: Русский** (or your Russian language), and import. Only this add-on's phrases are added; other Russian phrases stay untouched. Re-import after upgrades that add new phrases.
