@@ -75,6 +75,12 @@ class Award extends Entity
 
 	protected function _preSave()
 	{
+		// A Media Gallery page link (index.php?media/name.123/) shows a web page, not the picture: point at the image itself.
+		if ($this->icon_type === 'image' && preg_match('#media/[^/?&]+\.\d+/?$#', $this->icon_value))
+		{
+			$this->icon_value = rtrim($this->icon_value, '/') . '/full';
+		}
+
 		if ($this->icon_type === 'fa' && !preg_match('/^[a-z0-9 \-]+$/i', $this->icon_value))
 		{
 			$this->error(\XF::phrase('ma_please_enter_valid_icon'), 'icon_value');

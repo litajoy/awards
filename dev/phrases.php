@@ -36,7 +36,7 @@ return [
 	'ma_icon_font_awesome' => 'Font Awesome icon',
 	'ma_icon_font_awesome_explain' => 'Icon name such as <code>fa-trophy</code>, <code>fa-medal</code> or <code>fa-star</code>. Add a style prefix like <code>fas fa-award</code> if needed.',
 	'ma_icon_image' => 'Image',
-	'ma_icon_image_explain' => 'Image URL or a path relative to your forum root, such as <code>data/assets/awards/helper.png</code>. Square images around 64x64 work best.',
+	'ma_icon_image_explain' => 'Image URL or a path relative to your forum root, such as <code>data/assets/awards/helper.png</code>. A Media Gallery link like <code>index.php?media/medal.123/</code> also works. Square images around 64x64 work best.',
 	'ma_please_enter_valid_icon' => 'Please enter a valid icon.',
 	'ma_award_description_explain' => 'Shown on the awards page and the award\'s own page.',
 	'ma_points' => 'Points',
