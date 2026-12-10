@@ -21,6 +21,8 @@ class Setup extends AbstractSetup
 	{
 		$sm = $this->schemaManager();
 
+		if (!$sm->tableExists('xf_ma_award'))
+		{
 		$sm->createTable('xf_ma_award', function (Create $table)
 		{
 			$table->addColumn('award_id', 'int')->autoIncrement();
@@ -37,7 +39,10 @@ class Setup extends AbstractSetup
 			$table->addColumn('allow_nominations', 'tinyint', 3)->unsigned()->setDefault(0);
 			$table->addKey('display_order');
 		});
+		}
 
+		if (!$sm->tableExists('xf_ma_user_award'))
+		{
 		$sm->createTable('xf_ma_user_award', function (Create $table)
 		{
 			$table->addColumn('user_award_id', 'int')->autoIncrement();
@@ -56,10 +61,15 @@ class Setup extends AbstractSetup
 			$table->addKey('given_date');
 			$table->addKey(['is_active', 'expiry_date']);
 		});
+		}
 	}
 
 	public function installStep2()
 	{
+		if ($this->schemaManager()->columnExists('xf_user', 'ma_award_cache'))
+		{
+			return;
+		}
 		$this->schemaManager()->alterTable('xf_user', function (Alter $table)
 		{
 			$table->addColumn('ma_award_cache', 'mediumblob')->nullable();
