@@ -1,5 +1,5 @@
 <?php
-// Russian translations. Built into languages/ru-RU-member-awards.xml by build.php
+// Russian translations, written into every Russian language on install/upgrade by MemberAwards\Translations\Installer.
 return [
 	'admin_navigation.memberAwards' => 'Награды участников',
 	'admin_navigation.memberAwardGrants' => 'Выданные награды',
@@ -61,7 +61,7 @@ return [
 	'ma_no_awards_have_been_granted_yet' => 'Подходящих выданных наград не найдено.',
 	'ma_requested_award_not_found' => 'Запрошенная награда не найдена.',
 	'ma_rebuild_caches' => 'Перестроить кэш наград',
-	'ma_rebuild_caches_explain' => 'Перестраивает кэш списка наград и наград, отображаемых у каждого участника. Обычно он обновляется автоматически.',
+	'ma_rebuild_caches_explain' => 'Перестраивает кэш списка наград и наград, отображаемых у каждого участника, и заново применяет переводы дополнения. Обычно всё обновляется автоматически.',
 	'ma_rebuilding_member_awards' => 'Перестроение наград участников',
 	'ma_any_status' => 'Любой статус',
 	'ma_active' => 'Действующие',

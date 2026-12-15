@@ -99,6 +99,19 @@ class Setup extends AbstractSetup
 	{
 		$this->app->jobManager()->enqueueUnique('permissionRebuild', 'XF:PermissionRebuild', [], false);
 		\XF::repository('MemberAwards:Award')->rebuildAwardCache();
+		$this->installTranslations();
+	}
+
+	protected function installTranslations()
+	{
+		try
+		{
+			\MemberAwards\Translations\Installer::install();
+		}
+		catch (\Exception $e)
+		{
+			\XF::logException($e, false, 'Member Awards translations: ');
+		}
 	}
 
 	// ################################ UPGRADE ################################
@@ -108,6 +121,7 @@ class Setup extends AbstractSetup
 	public function postUpgrade($previousVersion, array &$stateChanges)
 	{
 		\XF::repository('MemberAwards:Award')->rebuildAwardCache();
+		$this->installTranslations();
 	}
 
 	// ############################### UNINSTALL ###############################
@@ -134,6 +148,7 @@ class Setup extends AbstractSetup
 		$db->delete('xf_permission_entry_content', 'permission_group_id = ?', 'memberAwards');
 		$db->delete('xf_user_alert', 'content_type = ?', 'ma_user_award');
 		$db->delete('xf_data_registry', 'data_key = ?', 'maAwards');
+		$db->delete('xf_phrase', 'addon_id = ? AND language_id > 0', 'MemberAwards');
 
 		\XF\Util\File::deleteAbstractedDirectory('data://ma_awards');
 	}

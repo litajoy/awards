@@ -64,7 +64,7 @@ return [
 	'ma_no_awards_have_been_granted_yet' => 'No matching award grants were found.',
 	'ma_requested_award_not_found' => 'The requested award could not be found.',
 	'ma_rebuild_caches' => 'Rebuild award caches',
-	'ma_rebuild_caches_explain' => 'Rebuilds the cached award list and every member\'s displayed awards. This is normally kept up to date automatically.',
+	'ma_rebuild_caches_explain' => 'Rebuilds the cached award list and every member\'s displayed awards, and re-applies the add-on\'s translations. This is normally kept up to date automatically.',
 	'ma_rebuilding_member_awards' => 'Rebuilding member awards',
 	'ma_any_status' => 'Any status',
 	'ma_active' => 'Active',

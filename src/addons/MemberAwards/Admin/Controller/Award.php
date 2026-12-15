@@ -179,6 +179,7 @@ class Award extends AbstractController
 		if ($this->isPost())
 		{
 			$this->getAwardRepo()->rebuildAwardCache();
+			\MemberAwards\Translations\Installer::install();
 			$this->app->jobManager()->enqueueUnique('maUserAwardCache', 'MemberAwards:UserAwardCache', [], true);
 			return $this->redirect($this->buildLink('tools/run-job', null, [
 				'only' => 'maUserAwardCache',
